@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "run_id": "20261130T084002Z",
+  "last_success": "2026-11-30T08:40:02.480254+00:00",
+  "sources": {
+    "qip2026": {
+      "status": "success",
+      "fetched": 158,
+      "included": 158,
+      "last_success": "2026-11-30T08:40:02.480254+00:00",
+      "covered_from": "2026-06-08",
+      "message": "Completed",
+      "query_from": "2026-11-09"
+    },
+    "nqi": {
+      "status": "success",
+      "fetched": 66,
+      "included": 66,
+      "last_success": "2026-11-30T08:40:02.480254+00:00",
+      "covered_from": "2026-06-08",
+      "message": "Completed",
+      "query_from": "2026-11-09"
+    },
+    "gao": {
+      "status": "success",
+      "fetched": 1,
+      "included": 1,
+      "last_success": "2026-11-30T08:40:02.480254+00:00",
+      "covered_from": "2026-06-08",
+      "message": "Completed",
+      "query_from": "2026-11-09"
+    },
+    "osti": {
+      "status": "success",
+      "fetched": 2,
+      "included": 2,
+      "last_success": "2026-11-30T08:40:02.480254+00:00",
+      "covered_from": "2026-06-08",
+      "message": "Completed",
+      "query_from": "2026-11-09"
+    },
+    "arxiv": {
+      "status": "success",
+      "fetched": 2333,
+      "included": 1900,
+      "last_success": "2026-11-30T08:40:02.480254+00:00",
+      "covered_from": "2026-06-08",
+      "message": "Completed",
+      "query_from": "2026-11-09"
+    },
+    "crossref": {
+      "status": "success",
+      "fetched": 1915,
+      "included": 1011,
+      "last_success": "2026-11-30T08:40:02.480254+00:00",
+      "covered_from": "2026-06-08",
+      "message": "Completed",
+      "query_from": "2026-11-09"
+    },
+    "openalex": {
+      "status": "success",
+      "message": "Keyless DOI metadata enrichment; limited per-run budget.",
+      "fetched": 25,
+      "last_success": "2026-11-30T08:40:02.480254+00:00"
+    }
+  },
+  "record_count": 15947,
+  "content_hash": "6545a2f98f27a78f40474cff68eeb0567f41b3ed4e0f07b1d3d81320aa030c8d",
+  "code_sha": "3e4aadc0c3bbd49b743ab044c8b2f899dc1da6d8",
+  "baseline": "2026-09-07",
+  "initial_backfill": false,
+  "status": "success"
+}
